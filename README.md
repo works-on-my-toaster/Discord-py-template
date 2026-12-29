@@ -12,7 +12,7 @@ A clean discord.py starter with slash commands, moderation and a console you'll 
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11+-5865F2?style=for-the-badge&logo=python&logoColor=white&labelColor=1e1f22)](https://www.python.org/downloads/)
 [![discord.py 2.x](https://img.shields.io/badge/discord.py-2.x-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=1e1f22)](https://github.com/Rapptz/discord.py)
 [![License: MIT](https://img.shields.io/badge/License-MIT-5865F2?style=for-the-badge&labelColor=1e1f22)](LICENSE)
-[![Use this template](https://img.shields.io/badge/Use_this-Template-2ea043?style=for-the-badge&logo=github&logoColor=white&labelColor=1e1f22)](https://github.com/works-on-my-toaster/discord-bot-template/generate)
+[![Use this template](https://img.shields.io/badge/Use_this-Template-2ea043?style=for-the-badge&logo=github&logoColor=white&labelColor=1e1f22)](https://github.com/works-on-my-toaster/Discord-py-template/generate)
 
 **[Features](#features)** &nbsp;•&nbsp;
 **[Quick Start](#quick-start)** &nbsp;•&nbsp;
@@ -74,20 +74,20 @@ A clean discord.py starter with slash commands, moderation and a console you'll 
 
 <a id="features"></a>
 
-## <img src="https://api.iconify.design/lucide/layers.svg?color=%235865F2" width="26" height="26" align="center" alt=""> Features
+## <img src="https://api.iconify.design/lucide/layers.svg?color=%235865F2" width="26" height="26" align="absmiddle" alt=""> Features
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://api.iconify.design/lucide/terminal.svg?color=%235865F2" width="20" height="20" align="center" alt=""> **Rich Console UI**
+<img src="https://api.iconify.design/lucide/terminal.svg?color=%235865F2" width="20" height="20" align="absmiddle" alt=""> **Rich Console UI**
 
 ASCII banner, animated cog loader, live status panel and readable logs.
 
 </td>
 <td width="50%" valign="top">
 
-<img src="https://api.iconify.design/lucide/blocks.svg?color=%235865F2" width="20" height="20" align="center" alt=""> **Modular Cogs**
+<img src="https://api.iconify.design/lucide/blocks.svg?color=%235865F2" width="20" height="20" align="absmiddle" alt=""> **Modular Cogs**
 
 Drop a file into `cogs/` and it loads automatically. A broken cog never stops the rest.
 
@@ -96,14 +96,14 @@ Drop a file into `cogs/` and it loads automatically. A broken cog never stops th
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://api.iconify.design/lucide/zap.svg?color=%235865F2" width="20" height="20" align="center" alt=""> **Slash Commands**
+<img src="https://api.iconify.design/lucide/zap.svg?color=%235865F2" width="20" height="20" align="absmiddle" alt=""> **Slash Commands**
 
 13 ready-to-use commands, synced with Discord on every start.
 
 </td>
 <td width="50%" valign="top">
 
-<img src="https://api.iconify.design/lucide/palette.svg?color=%235865F2" width="20" height="20" align="center" alt=""> **Reusable Embeds**
+<img src="https://api.iconify.design/lucide/palette.svg?color=%235865F2" width="20" height="20" align="absmiddle" alt=""> **Reusable Embeds**
 
 One helper for consistent success, error, info and warning messages.
 
@@ -112,14 +112,14 @@ One helper for consistent success, error, info and warning messages.
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://api.iconify.design/lucide/feather.svg?color=%235865F2" width="20" height="20" align="center" alt=""> **Zero-Database Setup**
+<img src="https://api.iconify.design/lucide/feather.svg?color=%235865F2" width="20" height="20" align="absmiddle" alt=""> **Zero-Database Setup**
 
 Nothing to host or migrate. Add your token to `.env` and start.
 
 </td>
 <td width="50%" valign="top">
 
-<img src="https://api.iconify.design/lucide/shield-check.svg?color=%235865F2" width="20" height="20" align="center" alt=""> **Permission Handling**
+<img src="https://api.iconify.design/lucide/shield-check.svg?color=%235865F2" width="20" height="20" align="absmiddle" alt=""> **Permission Handling**
 
 Checks user permissions, bot permissions and role order, with clear error messages.
 
@@ -129,11 +129,11 @@ Checks user permissions, bot permissions and role order, with clear error messag
 
 <a id="quick-start"></a>
 
-## <img src="https://api.iconify.design/lucide/rocket.svg?color=%235865F2" width="26" height="26" align="center" alt=""> Quick Start
+## <img src="https://api.iconify.design/lucide/rocket.svg?color=%235865F2" width="26" height="26" align="absmiddle" alt=""> Quick Start
 
 #### 1. Create your own repository
 
-Click **[Use this template](https://github.com/works-on-my-toaster/discord-bot-template/generate)**, choose a name and create the repository. You get your own copy with a clean Git history.
+Click **[Use this template](https://github.com/works-on-my-toaster/Discord-py-template/generate)**, choose a name and create the repository. You get your own copy with a clean Git history.
 
 #### 2. Clone it
 
@@ -206,7 +206,7 @@ When the **Online** panel appears, type `/ping` in your server.
 
 <a id="architecture"></a>
 
-## <img src="https://api.iconify.design/lucide/workflow.svg?color=%235865F2" width="26" height="26" align="center" alt=""> Architecture
+## <img src="https://api.iconify.design/lucide/workflow.svg?color=%235865F2" width="26" height="26" align="absmiddle" alt=""> Architecture
 
 ```mermaid
 flowchart TB
@@ -238,7 +238,7 @@ flowchart TB
 <summary><b>Show the project structure</b></summary>
 
 ```text
-discord-bot-template/
+Discord-py-template/
 ├── cogs/                 Bot features, loaded automatically
 │   ├── __init__.py
 │   ├── general.py        Info commands
@@ -261,7 +261,7 @@ discord-bot-template/
 
 <a id="commands"></a>
 
-## <img src="https://api.iconify.design/lucide/square-slash.svg?color=%235865F2" width="26" height="26" align="center" alt=""> Commands
+## <img src="https://api.iconify.design/lucide/square-slash.svg?color=%235865F2" width="26" height="26" align="absmiddle" alt=""> Commands
 
 | Category | Command | Description | Required permission |
 | :--- | :--- | :--- | :--- |
@@ -284,7 +284,7 @@ discord-bot-template/
 
 <a id="creating-a-cog"></a>
 
-## <img src="https://api.iconify.design/lucide/code.svg?color=%235865F2" width="26" height="26" align="center" alt=""> Creating a Cog
+## <img src="https://api.iconify.design/lucide/code.svg?color=%235865F2" width="26" height="26" align="absmiddle" alt=""> Creating a Cog
 
 One file, one restart, one new command.
 
@@ -331,7 +331,7 @@ To add more commands, add more methods to the class. Function parameters become 
 
 <a id="troubleshooting"></a>
 
-## <img src="https://api.iconify.design/lucide/life-buoy.svg?color=%235865F2" width="26" height="26" align="center" alt=""> Troubleshooting
+## <img src="https://api.iconify.design/lucide/life-buoy.svg?color=%235865F2" width="26" height="26" align="absmiddle" alt=""> Troubleshooting
 
 <details>
 <summary><b>Show common problems and solutions</b></summary>
@@ -364,11 +364,11 @@ To add more commands, add more methods to the class. Function parameters become 
 
 **Did this template save you time?** A star helps other developers find it.
 
-[![Star this repository](https://img.shields.io/badge/Star_this_repository-5865F2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/works-on-my-toaster/discord-bot-template)
+[![Star this repository](https://img.shields.io/badge/Star_this_repository-5865F2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/works-on-my-toaster/Discord-py-template)
 
-[Report a bug](https://github.com/works-on-my-toaster/discord-bot-template/issues) &nbsp;•&nbsp;
-[Request a feature](https://github.com/works-on-my-toaster/discord-bot-template/issues) &nbsp;•&nbsp;
-[Contribute](https://github.com/works-on-my-toaster/discord-bot-template/pulls)
+[Report a bug](https://github.com/works-on-my-toaster/Discord-py-template/issues) &nbsp;•&nbsp;
+[Request a feature](https://github.com/works-on-my-toaster/Discord-py-template/issues) &nbsp;•&nbsp;
+[Contribute](https://github.com/works-on-my-toaster/Discord-py-template/pulls)
 
 Released under the [MIT License](LICENSE) &nbsp;•&nbsp; [Back to top](#top)
 
