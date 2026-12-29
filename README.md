@@ -1,183 +1,299 @@
 <div align="center">
 
-# 🤖 Discord Bot Template
+<a id="top"></a>
 
-**Clone it, add your token, and have a modern Discord bot online in minutes.**
+<img src="https://api.iconify.design/simple-icons/discord.svg?color=%235865F2" width="96" height="96" alt="Discord logo">
 
-[![Python 3.11+](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/)
-[![discord.py 2.x](https://img.shields.io/badge/discord.py-2.x-5865F2?logo=discord&logoColor=white)](https://github.com/Rapptz/discord.py)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
-![Code style: clean](https://img.shields.io/badge/Code%20style-clean-ff69b4)
+# Discord Bot Template
 
-[Preview](#-preview) •
-[Features](#-features) •
-[Quick Start](#-quick-start) •
-[Discord Setup](#-discord-portal-setup) •
-[Commands](#-commands) •
-[New Cog](#-creating-a-new-cog)
+**Skip the boilerplate. Ship your Discord bot today.**<br>
+A clean discord.py starter with slash commands, moderation and a console you'll enjoy looking at.
+
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11+-5865F2?style=for-the-badge&logo=python&logoColor=white&labelColor=1e1f22)](https://www.python.org/downloads/)
+[![discord.py 2.x](https://img.shields.io/badge/discord.py-2.x-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=1e1f22)](https://github.com/Rapptz/discord.py)
+[![License: MIT](https://img.shields.io/badge/License-MIT-5865F2?style=for-the-badge&labelColor=1e1f22)](LICENSE)
+[![Use this template](https://img.shields.io/badge/Use_this-Template-2ea043?style=for-the-badge&logo=github&logoColor=white&labelColor=1e1f22)](https://github.com/works-on-my-toaster/discord-bot-template/generate)
+
+**[Features](#features)** &nbsp;•&nbsp;
+**[Quick Start](#quick-start)** &nbsp;•&nbsp;
+**[Architecture](#architecture)** &nbsp;•&nbsp;
+**[Commands](#commands)** &nbsp;•&nbsp;
+**[Creating a Cog](#creating-a-cog)**
+
+<br>
+
+<table>
+<tr>
+<th align="left">
+<img src="https://api.iconify.design/material-symbols/circle.svg?color=%23ff5f57" width="14" height="14" alt="">
+<img src="https://api.iconify.design/material-symbols/circle.svg?color=%23febc2e" width="14" height="14" alt="">
+<img src="https://api.iconify.design/material-symbols/circle.svg?color=%2328c840" width="14" height="14" alt="">
+&nbsp; <code>python main.py</code>
+</th>
+</tr>
+<tr>
+<td>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=1800&pause=700&color=5865F2&background=0D1117&center=true&vCenter=true&width=760&height=220&lines=Loading+general...;Loading+moderation...;Synced+13+slash+commands;Online+and+ready" width="760" alt="Animated demo of the console startup">
+</td>
+</tr>
+</table>
 
 </div>
 
----
+<details>
+<summary><b>Show the full startup output</b></summary>
 
-## 📸 Preview
+```text
+    ____  _________ __________  ____  ____     ____  ____  ______
+   / __ \/  _/ ___// ____/ __ \/ __ \/ __ \   / __ )/ __ \/_  __/
+  / / / // / \__ \/ /   / / / / /_/ / / / /  / __  / / / / / /
+ / /_/ // / ___/ / /___/ /_/ / _, _/ /_/ /  / /_/ / /_/ / / /
+/_____/___//____/\____/\____/_/ |_/_____/  /_____/\____/ /_/
 
-<div align="center">
-
-![Console startup animation](https://placehold.co/800x400/1e1f22/5865F2?text=Console+Startup+Animation)
-
-![Custom embeds](https://placehold.co/800x400/1e1f22/5865F2?text=Custom+Embeds)
-
-</div>
-
-## ✨ Features
-
-- 🎨 **Rich console UI** – ASCII banner, animated cog loader, status panel and clean logs
-- 🧩 **Modular cogs** – drop a file into `cogs/` and it loads automatically
-- ⚡ **Slash commands** – 13 ready-to-use commands, synced on every start
-- 💬 **Reusable embeds** – consistent success, error, info and warning messages
-- 🛡️ **Safe moderation** – permission and role checks with clear error messages
-- 👋 **Welcome and goodbye messages** – sent to your server's system messages channel
-- 🪶 **Lightweight** – no database required
-
-## 🚀 Quick Start
-
-You need [Python 3.11+](https://www.python.org/downloads/), [Git](https://git-scm.com/downloads) and a bot token. No token yet? Do the [Discord Portal Setup](#-discord-portal-setup) first.
-
-**1. Clone the repository**
-
-```bash
-git clone https://github.com/works-on-my-toaster/discord-bot-template.git
-cd discord-bot-template
+           INFO     Synced 13 slash commands
+          Cogs
+┌────────────┬──────────┐
+│ Cog        │ Status   │
+├────────────┼──────────┤
+│ events     │ ✔ Loaded │
+│ fun        │ ✔ Loaded │
+│ general    │ ✔ Loaded │
+│ moderation │ ✔ Loaded │
+└────────────┴──────────┘
+┌──────── ● Online ────────┐
+│ Username    MyBot#1234   │
+│ Bot ID      123456789012 │
+│ Servers     1            │
+│ Latency     42 ms        │
+│ Python      3.12.10      │
+│ discord.py  2.7.1        │
+└──────────────────────────┘
 ```
 
-**2. Create and activate a virtual environment**
+</details>
 
-Windows (PowerShell):
+<a id="features"></a>
+
+## <img src="https://api.iconify.design/lucide/layers.svg?color=%235865F2" width="26" height="26" align="center" alt=""> Features
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://api.iconify.design/lucide/terminal.svg?color=%235865F2" width="20" height="20" align="center" alt=""> **Rich Console UI**
+
+ASCII banner, animated cog loader, live status panel and readable logs.
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://api.iconify.design/lucide/blocks.svg?color=%235865F2" width="20" height="20" align="center" alt=""> **Modular Cogs**
+
+Drop a file into `cogs/` and it loads automatically. A broken cog never stops the rest.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://api.iconify.design/lucide/zap.svg?color=%235865F2" width="20" height="20" align="center" alt=""> **Slash Commands**
+
+13 ready-to-use commands, synced with Discord on every start.
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://api.iconify.design/lucide/palette.svg?color=%235865F2" width="20" height="20" align="center" alt=""> **Reusable Embeds**
+
+One helper for consistent success, error, info and warning messages.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://api.iconify.design/lucide/feather.svg?color=%235865F2" width="20" height="20" align="center" alt=""> **Zero-Database Setup**
+
+Nothing to host or migrate. Add your token to `.env` and start.
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://api.iconify.design/lucide/shield-check.svg?color=%235865F2" width="20" height="20" align="center" alt=""> **Permission Handling**
+
+Checks user permissions, bot permissions and role order, with clear error messages.
+
+</td>
+</tr>
+</table>
+
+<a id="quick-start"></a>
+
+## <img src="https://api.iconify.design/lucide/rocket.svg?color=%235865F2" width="26" height="26" align="center" alt=""> Quick Start
+
+#### 1. Create your own repository
+
+Click **[Use this template](https://github.com/works-on-my-toaster/discord-bot-template/generate)**, choose a name and create the repository. You get your own copy with a clean Git history.
+
+#### 2. Clone it
+
+Replace `YOUR_USERNAME` and `YOUR_REPOSITORY` with your own:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+cd YOUR_REPOSITORY
+```
+
+#### 3. Install the dependencies
+
+You need [Python 3.11+](https://www.python.org/downloads/).
+
+<details open>
+<summary><b>Windows (PowerShell)</b></summary>
 
 ```powershell
 python -m venv .venv
 .venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+cp .env.example .env
 ```
 
-Linux and macOS:
+</details>
+
+<details>
+<summary><b>Linux and macOS</b></summary>
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-```
-
-**3. Install the dependencies**
-
-```bash
 pip install -r requirements.txt
+cp .env.example .env
 ```
 
-**4. Rename `.env.example` to `.env`**
+</details>
 
-Windows (PowerShell):
+#### 4. Create the Discord bot
 
-```powershell
-Rename-Item .env.example .env
-```
+1. Open the [Discord Developer Portal](https://discord.com/developers/applications) and create a **New Application**.
+2. On the **Bot** page, click **Reset Token** and copy the token.
+3. On the **OAuth2** page, select the scopes `bot` and `applications.commands`.
+4. Select these bot permissions: View Channels, Send Messages, Embed Links, Read Message History, Manage Messages, Kick Members, Ban Members and Timeout Members.
+5. Open the generated URL and invite the bot to your server.
 
-Linux and macOS:
+> [!IMPORTANT]
+> Enable the **Server Members Intent** under **Bot > Privileged Gateway Intents**. The bot does not start without it. The Presence and Message Content intents are not needed.
 
-```bash
-mv .env.example .env
-```
-
-Open `.env` and fill in your values:
+#### 5. Add your settings to `.env`
 
 ```env
 DISCORD_TOKEN=YOUR_BOT_TOKEN
 GUILD_ID=YOUR_GUILD_ID
 ```
 
-| Variable | Required | Description |
-| --- | :---: | --- |
-| `DISCORD_TOKEN` | ✅ | Your bot token |
-| `GUILD_ID` | ❌ | Your server ID. Commands sync only to this server. Leave it empty to sync them to every server. |
-
 > [!TIP]
-> To copy your server ID, enable **Developer Mode** in the Discord settings, then right-click your server and choose **Copy Server ID**.
+> `GUILD_ID` is your server ID. Turn on **Developer Mode** in the Discord settings, then right-click your server and choose **Copy Server ID**. Leave it empty to sync the commands to every server.
 
-**5. Start the bot**
+> [!WARNING]
+> Never share or commit your token. If it leaks, reset it in the Developer Portal right away.
+
+#### 6. Start the bot
 
 ```bash
 python main.py
 ```
 
-When the **● Online** panel appears, type `/ping` in your server. 🎉
+When the **Online** panel appears, type `/ping` in your server.
 
-## 🔧 Discord Portal Setup
+<a id="architecture"></a>
 
-1. Open the [Discord Developer Portal](https://discord.com/developers/applications) and create a **New Application**.
-2. On the **Bot** page, click **Reset Token** and copy the token.
-3. On the same page, enable the **Server Members Intent**.
-4. On the **OAuth2** page, select the scopes `bot` and `applications.commands`.
-5. Select these bot permissions: View Channels, Send Messages, Embed Links, Read Message History, Manage Messages, Kick Members, Ban Members and Timeout Members.
-6. Open the generated URL and invite the bot to your server.
+## <img src="https://api.iconify.design/lucide/workflow.svg?color=%235865F2" width="26" height="26" align="center" alt=""> Architecture
 
-> [!IMPORTANT]
-> The bot does not start without the **Server Members Intent**. Enable it under **Bot → Privileged Gateway Intents**. The Presence and Message Content intents are not needed.
+```mermaid
+flowchart TB
+    env[".env"] -->|settings| config["config.py"]
+    config -->|token and server ID| main["main.py"]
+    main -->|loads automatically| cogs
 
-> [!WARNING]
-> Never share or commit your token. If it leaks, reset it in the Developer Portal right away.
+    subgraph cogs["cogs/"]
+        direction TB
+        general["general.py"]
+        moderation["moderation.py"]
+        fun["fun.py"]
+        events["events.py"]
+    end
 
-## 📁 Project Structure
+    user(["Discord user"]) -->|slash command or event| cogs
+    cogs -->|builds the reply| embeds["utils/embeds.py"]
+    embeds -->|embed| reply(["Reply in Discord"])
+
+    classDef core fill:#5865F2,stroke:#4752C4,color:#ffffff
+    classDef cog fill:#2b2d31,stroke:#5865F2,color:#ffffff
+    classDef discord fill:#248046,stroke:#1a6334,color:#ffffff
+    class env,config,main,embeds core
+    class general,moderation,fun,events cog
+    class user,reply discord
+```
+
+<details>
+<summary><b>Show the project structure</b></summary>
 
 ```text
 discord-bot-template/
-├── cogs/                 # Bot features, loaded automatically
+├── cogs/                 Bot features, loaded automatically
 │   ├── __init__.py
-│   ├── general.py        # Info commands
-│   ├── moderation.py     # Moderation commands
-│   ├── fun.py            # Fun commands
-│   └── events.py         # Ready, join and leave events
+│   ├── general.py        Info commands
+│   ├── moderation.py     Moderation commands
+│   ├── fun.py            Fun commands
+│   └── events.py         Ready, join and leave events
 ├── utils/
 │   ├── __init__.py
-│   └── embeds.py         # Reusable embeds
-├── .env.example          # Example configuration
+│   └── embeds.py         Reusable embeds
+├── .env.example          Example configuration
 ├── .gitignore
-├── main.py               # Starts the bot and console UI
-├── config.py             # Loads settings from .env
-├── requirements.txt      # Dependencies
+├── main.py               Starts the bot and the console UI
+├── config.py             Loads settings from .env
+├── requirements.txt      Dependencies
 ├── README.md
 └── LICENSE
 ```
 
-## 📋 Commands
+</details>
 
-| Command | Description | Required permission |
-| --- | --- | --- |
-| **General** | | |
-| `/ping` | Display the bot latency | – |
-| `/help` | Display all available commands | – |
-| `/botinfo` | Display information about the bot | – |
-| `/serverinfo` | Display information about the server | – |
-| `/userinfo` | Display information about a user | – |
-| **Moderation** | | |
-| `/ban` | Ban a member | Ban Members |
-| `/kick` | Kick a member | Kick Members |
-| `/timeout` | Time out a member for up to 28 days | Timeout Members |
-| `/untimeout` | Remove a member's timeout | Timeout Members |
-| `/purge` | Delete up to 100 recent messages | Manage Messages |
-| **Fun** | | |
-| `/8ball` | Ask the magic 8-ball a question | – |
-| `/coinflip` | Flip a coin | – |
-| `/roll` | Roll a dice with 2 to 1000 sides | – |
+<a id="commands"></a>
 
-For moderation commands, both you and the bot need the permission. To ban, kick or time out someone, the bot's role must also be above that member's highest role.
+## <img src="https://api.iconify.design/lucide/square-slash.svg?color=%235865F2" width="26" height="26" align="center" alt=""> Commands
 
-## 🧩 Creating a New Cog
+| Category | Command | Description | Required permission |
+| :--- | :--- | :--- | :--- |
+| **General** | `/ping` | Display the bot latency | None |
+| | `/help` | Display all available commands | None |
+| | `/botinfo` | Display information about the bot | None |
+| | `/serverinfo` | Display information about the server | None |
+| | `/userinfo` | Display information about a user | None |
+| **Moderation** | `/ban` | Ban a member | Ban Members |
+| | `/kick` | Kick a member | Kick Members |
+| | `/timeout` | Time out a member for up to 28 days | Timeout Members |
+| | `/untimeout` | Remove a member's timeout | Timeout Members |
+| | `/purge` | Delete up to 100 recent messages | Manage Messages |
+| **Fun** | `/8ball` | Ask the magic 8-ball a question | None |
+| | `/coinflip` | Flip a coin | None |
+| | `/roll` | Roll a dice with 2 to 1000 sides | None |
+
+> [!NOTE]
+> For moderation commands, both you and the bot need the permission. To act on a member, the bot's role must also be above that member's highest role.
+
+<a id="creating-a-cog"></a>
+
+## <img src="https://api.iconify.design/lucide/code.svg?color=%235865F2" width="26" height="26" align="center" alt=""> Creating a Cog
+
+One file, one restart, one new command.
 
 <details>
-<summary><b>Click to expand the tutorial</b></summary>
+<summary><b>Show the complete example</b></summary>
 
 <br>
 
-**1. Create the file `cogs/greetings.py`:**
+**1.** Create the file `cogs/greetings.py` and paste this code:
 
 ```python
 import discord
@@ -188,10 +304,16 @@ from utils import embeds
 
 
 class Greetings(commands.Cog):
-    @app_commands.command(description="Say hello.")
-    async def hello(self, interaction: discord.Interaction):
+    @app_commands.command(description="Say hello to someone.")
+    @app_commands.describe(user="Who to greet (default: you)")
+    async def hello(
+        self,
+        interaction: discord.Interaction,
+        user: discord.User | None = None,
+    ):
+        user = user or interaction.user
         await interaction.response.send_message(
-            embed=embeds.success(f"Hello, {interaction.user.mention}!")
+            embed=embeds.success(f"Hello, {user.mention}!", title="Greetings")
         )
 
 
@@ -199,32 +321,55 @@ async def setup(bot: commands.Bot):
     await bot.add_cog(Greetings())
 ```
 
-**2. Restart the bot.** The cog is loaded and `/hello` is synced automatically.
+**2.** Restart the bot with `python main.py`. The new cog appears in the startup table.
 
-**3. Add more commands** as methods of the same class. Parameters become command options:
+**3.** Type `/hello` in your server.
 
-```python
-@app_commands.command(description="Add two numbers.")
-@app_commands.describe(first="First number", second="Second number")
-async def add(self, interaction: discord.Interaction, first: int, second: int):
-    await interaction.response.send_message(
-        embed=embeds.info(f"{first} + {second} = **{first + second}**")
-    )
-```
-
-**4. React to events** by adding a listener:
-
-```python
-@commands.Cog.listener()
-async def on_member_update(self, before: discord.Member, after: discord.Member):
-    if before.nick != after.nick:
-        print(f"{after.name} changed their nickname")
-```
-
-See the [discord.py event reference](https://discordpy.readthedocs.io/en/stable/api.html#event-reference) for all events.
+To add more commands, add more methods to the class. Function parameters become command options.
 
 </details>
 
-## 📄 License
+<a id="troubleshooting"></a>
 
-Released under the [MIT License](LICENSE).
+## <img src="https://api.iconify.design/lucide/life-buoy.svg?color=%235865F2" width="26" height="26" align="center" alt=""> Troubleshooting
+
+<details>
+<summary><b>Show common problems and solutions</b></summary>
+
+<br>
+
+| Problem | Solution |
+| :--- | :--- |
+| `DISCORD_TOKEN is missing` | Make sure the file is named exactly `.env` and is in the same folder as `main.py`. |
+| `Invalid DISCORD_TOKEN` | Reset the token in the Developer Portal and paste the new one into `.env`. |
+| `Enable the Server Members Intent` | Turn it on under **Bot > Privileged Gateway Intents**. |
+| `Could not sync commands` | Check `GUILD_ID` and make sure the bot was invited to that server. |
+| A cog shows `Failed` | Read the error above the table. It names the file and line. |
+| Slash commands don't appear | Restart Discord and check that the bot was invited with the `applications.commands` scope. |
+| PowerShell blocks `Activate.ps1` | Run `Set-ExecutionPolicy -Scope Process RemoteSigned`, then activate again. |
+
+</details>
+
+<br>
+
+---
+
+<div align="center">
+
+<a id="support"></a>
+
+<img src="https://api.iconify.design/lucide/star.svg?color=%235865F2" width="40" height="40" alt="">
+
+## Support & Star
+
+**Did this template save you time?** A star helps other developers find it.
+
+[![Star this repository](https://img.shields.io/badge/Star_this_repository-5865F2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/works-on-my-toaster/discord-bot-template)
+
+[Report a bug](https://github.com/works-on-my-toaster/discord-bot-template/issues) &nbsp;•&nbsp;
+[Request a feature](https://github.com/works-on-my-toaster/discord-bot-template/issues) &nbsp;•&nbsp;
+[Contribute](https://github.com/works-on-my-toaster/discord-bot-template/pulls)
+
+Released under the [MIT License](LICENSE) &nbsp;•&nbsp; [Back to top](#top)
+
+</div>
